@@ -1,0 +1,22 @@
+Extracted Data:
+{
+  "emails": [
+    "admin.rw@payments.co.rw",
+    "max.ishimwe@gmail.com"
+  ],
+  "urls": [
+    "https://www.visitrwanda.com",
+    "http://api.docs.local/help",
+    "http://secure-login.fake/login"
+  ],
+  "phoneNumbers": [
+    "+250 788 123 456",
+    "+250-722-987-654"
+  ],
+  "time": [
+    "14:30"
+  ],
+  "creditCards": [
+    "****-****-****-1234"
+  ]
+}
